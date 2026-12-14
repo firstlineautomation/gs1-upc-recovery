@@ -1,0 +1,14 @@
+{
+  "name": "gs1-upc-recovery",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript utility for GS1 Mod-10 UPC-A / EAN-13 / GTIN-14 verification, Excel 8.50E+11 detection, and stripped leading-zero recovery.",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "test": "node --test tests/index.test.mjs"
+  },
+  "keywords": ["upc", "ean", "gtin", "gs1", "barcode", "shopify-csv"],
+  "author": "Firstline Automation LLC",
+  "license": "MIT",
+  "homepage": "https://getskusnap.com/tools/upc-barcode-checker"
+}
